@@ -1,0 +1,1 @@
+Contains our basic interface for media types that we gather from reddit, whether it be a quote, an image, or an uplifting news story, all of those different medias should fit into this format.
