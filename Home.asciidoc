@@ -1,0 +1,5 @@
+Welcome to the MakeMeHappy wiki!
+
+This projects consists of three major components that need to work together to provide a happy user experience.
+
+This project connects happy content to the user in a a simplistic, web-friendly way while also providing developers with the tools to use our aggregators to use in their own applications
