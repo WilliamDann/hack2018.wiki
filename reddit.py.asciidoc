@@ -1,0 +1,1 @@
+Class that actually does the http requests to the Reddit API. We use the `praw` package as a wrapper in order to simplify our ordeal doing this process. Since the instance has to be a global variable, we define it in `init()`, and afterwards, the only function needed in this file is `getposts`.
