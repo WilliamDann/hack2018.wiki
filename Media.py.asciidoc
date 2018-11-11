@@ -1,1 +1,7 @@
-Contains our basic interface for media types that we gather from reddit, whether it be a quote, an image, or an uplifting news story, all of those different medias should fit into this format.
+Contains our basic interface for media types that we gather from reddit, whether it be a quote, an image, or an uplifting news story, all of those different medias should fit into this format. Fields of the media interface are as follows 
+```title <- reddit title
+image <- actual link to the img, not the bin data
+link <- shortened link to the reddit post its from
+content <- and text associated with post```
+
+It's fairly simple but it is enough information, the rest is thrown out because we only need our key information.
